@@ -1,0 +1,4 @@
+streamlit>=1.57
+pydantic>=2.7
+pytest>=8
+
